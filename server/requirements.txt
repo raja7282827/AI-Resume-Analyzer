@@ -1,0 +1,6 @@
+express
+cors
+multer
+dotenv
+pdf-parse
+@google/generative-ai
